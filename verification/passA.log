@@ -1,0 +1,62 @@
+governor             m=24.2672 b=14.4575 r2=0.1901 rem=514,807 margin 340,431 -> -689,183 ro -174,376 zeroed 0 off% 73.3
+secretary_of_state   m=25.5927 b=12.6039 r2=0.1864 rem=472,511 margin 289,167 -> -655,855 ro -183,344 zeroed 0 off% 69.6
+attorney_general     m=26.0586 b=13.3410 r2=0.2039 rem=480,964 margin 281,805 -> -680,123 ro -199,159 zeroed 0 off% 72.4
+treasurer            m=27.0474 b=11.1748 r2=0.2168 rem=419,415 margin 197,117 -> -641,713 ro -222,298 zeroed 0 off% 69.5
+superintendent       m=27.4464 b=11.2278 r2=0.2398 rem=402,580 margin 165,813 -> -639,347 ro -236,767 zeroed 0 off% 72.8
+mine_inspector       m=29.2258 b=10.1954 r2=0.3135 rem=358,240 margin 139,020 -> -577,460 ro -219,220 zeroed 0 off% 74.2
+corp_comm_pratte     m=0.2609 b=14.1703 r2=0.0000 rem=534,072 margin 184,902 -> -883,242 ro -349,170 zeroed 1 off% 68.5
+corp_comm_hill       m=5.0729 b=11.1236 r2=0.0094 rem=446,990 margin 203,981 -> -689,999 ro -243,009 zeroed 1 off% 64.2
+{"before": {"Pratte": 1276108, "Hill": 1224900, "Thompson": 1091206, "Heap": 1020919, "Cease": 70804}, "after": {"Pratte": 742036, "Hill": 777910, "Thompson": 1625278, "Heap": 1467909, "Cease": 70804}, "removed_only": {"Pratte": 742036, "Hill": 777910, "Thompson": 1091206, "Heap": 1020919, "Cease": 70804}, "seats_before": "Hill|Pratte", "seats_after": "Heap|Thompson", "seats_ro": "Heap|Thompson", "seat2_before": ["Hill", "Thompson", 133694], "seat2_after": ["Heap", "Hill", 689999], "seat2_ro": ["Heap", "Hill", 243009]}
+{'2018': {'m': 5.896, 'b': 2.1101, 'r2': 0.008746222454448449, 'fit_m': 5.896009662994935, 'fit_b': 2.1101224594802215, 'mean_G': 4.081966425738506, 'pos_G': 10, 'pooled_G': 10.267632097470901, 'removal_own': 208991, 'removal_2026line': 82559, 'zeroed_own': 6, 'dem': 994341, 'rep': 1330863, 'ballots': 2409910, 'margin': -336522, 'margin_off': -754504, 'dem_gt_regdem': 1}, '2022': {'m': 16.818, 'b': 8.3786, 'r2': 0.11882207847329362, 'fit_m': 16.818006474334094, 'fit_b': 8.378631711823715, 'mean_G': 13.511203465626808, 'pos_G': 15, 'pooled_G': 19.02078260156846, 'removal_own': 361485, 'removal_2026line': 302651, 'zeroed_own': 0, 'dem': 1287891, 'rep': 1270774, 'ballots': 2592313, 'margin': 17117, 'margin_off': -705853, 'dem_gt_regdem': 2}, '2026': {'m': 24.2672, 'b': 14.4575, 'r2': 0.19006548697786319, 'fit_m': 24.26585680652131, 'fit_b': 14.457916524849244, 'mean_G': 21.063456467568948, 'pos_G': 15, 'pooled_G': 26.66466485590099, 'removal_own': 514807, 'removal_2026line': 514807, 'zeroed_own': 0, 'dem': 1434824, 'rep': 1094393, 'ballots': 2608915, 'margin': 340431, 'margin_off': -689183, 'dem_gt_regdem': 8}}
+{'dG_18_22': {'mean': 9.4292370398883, 'positive': 15}, 'dG_22_26': {'mean': 7.552253001942143, 'positive': 15}}
+{
+"High Dem registration (baseline)": {
+"counties": "Apache|Santa Cruz|Coconino|Pima|Navajo",
+"n": 5,
+"D22_pooled": 40.000953544233106,
+"dem22": 320308,
+"dem26": 349304,
+"dem_chg_pct": 9.052536933201782,
+"regdem_chg_pct": -4.888500417165654,
+"votes_per_regdem22": 0.9089897780224645,
+"votes_per_regdem26": 1.0422256170334654,
+"mean_dG_18_22": 9.112615871836844,
+"mean_dG_22_26": 7.268863503625195,
+"removal_share22": 19.10037760902942,
+"removal_share26": 18.75926318018209,
+"ballots_share26": 21.13694773497795
+},
+"Middle": {
+"counties": "Greenlee|Yuma|Maricopa|Cochise|Pinal",
+"n": 5,
+"D22_pooled": 29.4637587179369,
+"dem22": 890491,
+"dem26": 1005259,
+"dem_chg_pct": 12.888170683364564,
+"regdem_chg_pct": -0.874235690742653,
+"votes_per_regdem22": 1.0474959828917063,
+"votes_per_regdem26": 1.192928055897717,
+"mean_dG_18_22": 9.550301291724441,
+"mean_dG_22_26": 9.636127000192863,
+"removal_share22": 74.18177794375977,
+"removal_share26": 74.92652586309045,
+"ballots_share26": 69.71549475548264
+},
+"Low Dem registration": {
+"counties": "Gila|Graham|Yavapai|La Paz|Mohave",
+"n": 5,
+"D22_pooled": 18.016615570346133,
+"dem22": 77092,
+"dem26": 80261,
+"dem_chg_pct": 4.110672962175066,
+"regdem_chg_pct": -9.400164580027038,
+"votes_per_regdem22": 1.1328395932522188,
+"votes_per_regdem26": 1.301776011677885,
+"mean_dG_18_22": 9.624793956103618,
+"mean_dG_22_26": 5.751768502008365,
+"removal_share22": 6.717844447210811,
+"removal_share26": 6.314210956727473,
+"ballots_share26": 9.147557509539405
+}
+}
+{'fit_m': -1.3877035817984584, 'fit_b': 4.633235004136085, 'r2': 0.00523106964686515, 'removal': 147473, 'margin_off': 45485, 'margin_ro': 192958, 'margin_off_pts': 1.7635675671064892}

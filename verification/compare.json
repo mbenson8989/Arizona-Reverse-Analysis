@@ -1,0 +1,111 @@
+{
+ "total_checks": 5055,
+ "mismatches": 0,
+ "by_group": {
+  "canvass_ballots_total": {
+   "checks": 1,
+   "mismatches": 0
+  },
+  "canvass_diffs": {
+   "checks": 4,
+   "mismatches": 0
+  },
+  "change_form": {
+   "checks": 67,
+   "mismatches": 0
+  },
+  "corp_comm": {
+   "checks": 27,
+   "mismatches": 0
+  },
+  "dG": {
+   "checks": 30,
+   "mismatches": 0
+  },
+  "dG_summary": {
+   "checks": 4,
+   "mismatches": 0
+  },
+  "historical": {
+   "checks": 546,
+   "mismatches": 0
+  },
+  "meta": {
+   "checks": 5,
+   "mismatches": 0
+  },
+  "race:attorney_general:county": {
+   "checks": 510,
+   "mismatches": 0
+  },
+  "race:attorney_general:statewide": {
+   "checks": 31,
+   "mismatches": 0
+  },
+  "race:corp_comm_hill:county": {
+   "checks": 510,
+   "mismatches": 0
+  },
+  "race:corp_comm_hill:statewide": {
+   "checks": 31,
+   "mismatches": 0
+  },
+  "race:corp_comm_pratte:county": {
+   "checks": 510,
+   "mismatches": 0
+  },
+  "race:corp_comm_pratte:statewide": {
+   "checks": 31,
+   "mismatches": 0
+  },
+  "race:governor:county": {
+   "checks": 510,
+   "mismatches": 0
+  },
+  "race:governor:statewide": {
+   "checks": 31,
+   "mismatches": 0
+  },
+  "race:mine_inspector:county": {
+   "checks": 510,
+   "mismatches": 0
+  },
+  "race:mine_inspector:statewide": {
+   "checks": 31,
+   "mismatches": 0
+  },
+  "race:secretary_of_state:county": {
+   "checks": 510,
+   "mismatches": 0
+  },
+  "race:secretary_of_state:statewide": {
+   "checks": 31,
+   "mismatches": 0
+  },
+  "race:superintendent:county": {
+   "checks": 510,
+   "mismatches": 0
+  },
+  "race:superintendent:statewide": {
+   "checks": 31,
+   "mismatches": 0
+  },
+  "race:treasurer:county": {
+   "checks": 510,
+   "mismatches": 0
+  },
+  "race:treasurer:statewide": {
+   "checks": 31,
+   "mismatches": 0
+  },
+  "saturation": {
+   "checks": 42,
+   "mismatches": 0
+  },
+  "saturation_corr_D22_demgrowth": {
+   "checks": 1,
+   "mismatches": 0
+  }
+ },
+ "examples": []
+}

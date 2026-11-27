@@ -1,0 +1,4 @@
+Group,counties,n,D22_pooled,dem22,dem26,dem_chg_pct,regdem_chg_pct,votes_per_regdem22,votes_per_regdem26,mean_dG_18_22,mean_dG_22_26,removal_share22,removal_share26,ballots_share26
+High Dem registration (baseline),Apache|Santa Cruz|Coconino|Pima|Navajo,5,40.000954,320308,349304,9.052537,-4.8885,0.90899,1.042226,9.112616,7.268864,19.100378,18.759263,21.136948
+Middle,Greenlee|Yuma|Maricopa|Cochise|Pinal,5,29.463759,890491,1005259,12.888171,-0.874236,1.047496,1.192928,9.550301,9.636127,74.181778,74.926526,69.715495
+Low Dem registration,Gila|Graham|Yavapai|La Paz|Mohave,5,18.016616,77092,80261,4.110673,-9.400165,1.13284,1.301776,9.624794,5.751769,6.717844,6.314211,9.147558

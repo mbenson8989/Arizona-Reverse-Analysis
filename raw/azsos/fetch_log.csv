@@ -1,0 +1,5 @@
+url,local_path,fetched_at_local,http_status,bytes,sha256,content_type
+https://apps.azsos.gov/election/2026/canvass/2026-GE-Canvass-Signed.pdf,raw/azsos/2026-GE-Canvass-Signed.pdf,2026-11-27T11:15:38-06:00,200,8665016,d2ac96dc75e8466f27125f6cb2f03e437591dfa7dc49d468f03aa143f74b6ff4,application/pdf
+https://apps.azsos.gov/election/2018/2018_1203_signed_official_statewide_canvass.pdf,raw/azsos/2018_1203_signed_official_statewide_canvass.pdf,2026-11-27T11:15:41-06:00,200,8917145,59bfb1a3de9a190b4dac7c4177a2858756a441a304e964d74d51fbfacf7c43d4,application/pdf
+https://apps.azsos.gov/election/voterreg/2018-10-01.csv,raw/azsos/2018-10-01.csv,2026-11-27T11:16:37-06:00,200,29917,bb32465b5473683d5dba0fb2084b764333c57068a6979cfb99288a0572579dbb,application/octet-stream
+https://apps.azsos.gov/election/voterreg/2018-10-01.pdf,raw/azsos/2018-10-01.pdf,2026-11-27T11:16:40-06:00,200,103586,5f2bda7086191a523f3377827657343d92e711b3654a9f71cfb6f16e2b164a6e,application/pdf
